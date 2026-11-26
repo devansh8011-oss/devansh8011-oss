@@ -10,8 +10,6 @@
 <br/>
 
 [![Startup](https://img.shields.io/badge/Startup-steelandstack.com-38BDF8?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0F172A)](https://www.steelandstack.com)
-[![Smart Warehouse](https://img.shields.io/badge/Live_Demo-warehouse--xi--ten.vercel.app-22D3EE?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A)](https://warehouse-xi-ten.vercel.app)
-[![AI Lab Monitor](https://img.shields.io/badge/Repo-ai--lab--monitor-A855F7?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A)](https://github.com/devansh8011-oss/ai-lab-monitor)
 [![Portfolio](https://img.shields.io/badge/Portfolio-steelcircuits.com-34D399?style=for-the-badge&logo=react&logoColor=white&labelColor=0F172A)](https://www.steelcircuits.com)
 [![Instagram](https://img.shields.io/badge/Instagram-devansh999ai-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0F172A)](https://instagram.com/devansh999ai)
 [![Email](https://img.shields.io/badge/Contact-devansh8011%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A)](mailto:devansh8011@gmail.com)
@@ -58,19 +56,19 @@ I am **Devansh Grover**, Founder at **[Steel and Stack](https://www.steelandstac
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🍰 CocoaDotts</h3>
-      <p align="center"><b>Artisan Bakery Commerce Engine</b></p>
-      <p>Custom digital ordering platform and business infrastructure built for a bespoke confectionery and artisan bakery, handling real-time custom cake workflows, tier selections, automated sales pipelines, and customer orders.</p>
+      <h3 align="center">📏 SonicRuler</h3>
+      <p align="center"><b>Zero-Boilerplate HC-SR04 Ultrasonic Sensor Library</b></p>
+      <p>A lightweight C++ library for HC-SR04 and HC-SR04P ultrasonic distance sensors across Arduino, ESP32, ESP8266, and Raspberry Pi Pico. Eliminates manual pin setup, pulse timing, and math—returning instant readings across 6 distance units (MM, CM, M, KM, INCH, FEET) in a single function call.</p>
       <p align="center">
-        <a href="https://www.cocoadotts.com"><b>Visit cocoadotts.com »</b></a>
+        <a href="https://github.com/devansh8011-oss/SonicRuler"><b>📦 Explore Repository »</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🏢 Steel and Stack</h3>
-      <p align="center"><b>Flagship Tech Innovation Studio</b></p>
-      <p>Next-generation tech innovation studio and engineering firm engineering high-performance web applications, automated business pipelines, custom PCB carrier boards, and integrated IoT hardware solutions.</p>
+      <h3 align="center">📡 NowRemote</h3>
+      <p align="center"><b>One-Line ESP-NOW Wireless Robotics Library</b></p>
+      <p>Dead-simple ESP-NOW wireless communication library for ESP32 robots (ESP32, S2, S3, C3, C6). Abstracts peer structs, callbacks, and raw memory buffers behind an intuitive Serial-style API for named telemetry and control values, with a built-in background timer failsafe to stop motors on signal loss.</p>
       <p align="center">
-        <a href="https://www.steelandstack.com"><b>Visit steelandstack.com »</b></a>
+        <a href="https://github.com/devansh8011-oss/NowRemote"><b>📦 Explore Repository »</b></a>
       </p>
     </td>
   </tr>

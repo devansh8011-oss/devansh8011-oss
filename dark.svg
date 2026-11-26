@@ -289,7 +289,7 @@
   <!-- Section Separator Line -->
   <line x1="476" y1="403" x2="1130" y2="403" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Row 9: SELECTED PROJECTS (Smart Warehouse, AI Lab Monitor, CocoaDotts) -->
+  <!-- Row 9: SELECTED PROJECTS (Smart Warehouse, AI Lab Monitor, NowRemote) -->
   <text x="476" y="426" class="label-col">&gt; PROJECTS</text>
   
   <!-- Project 1: Smart Warehouse -->
@@ -308,12 +308,12 @@
     <text x="906" y="456" font-size="11.5" fill="#94A3B8">&#8594; Vision Focus Tracker</text>
   </g>
 
-  <!-- Project 3: CocoaDotts -->
+  <!-- Project 3: NowRemote -->
   <g class="mono">
     <circle cx="594" cy="479" r="3" fill="#34D399"/>
-    <text x="606" y="483" font-size="12" font-weight="700" fill="#34D399">CocoaDotts</text>
-    <text x="700" y="483" font-size="11" fill="#64748B">[cocoadotts.com]</text>
-    <text x="828" y="483" font-size="11.5" fill="#94A3B8">&#8594; Artisan Bakery Commerce</text>
+    <text x="606" y="483" font-size="12" font-weight="700" fill="#34D399">NowRemote</text>
+    <text x="690" y="483" font-size="11" fill="#64748B">[github: NowRemote]</text>
+    <text x="840" y="483" font-size="11.5" fill="#94A3B8">&#8594; ESP-NOW Robotics Library</text>
   </g>
 
   <!-- Section Separator Line -->
