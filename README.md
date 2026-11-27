@@ -56,11 +56,11 @@ I am **Devansh Grover**, Founder at **[Steel and Stack](https://www.steelandstac
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">📏 SonicRuler</h3>
-      <p align="center"><b>Zero-Boilerplate HC-SR04 Ultrasonic Sensor Library</b></p>
-      <p>A lightweight C++ library for HC-SR04 and HC-SR04P ultrasonic distance sensors across Arduino, ESP32, ESP8266, and Raspberry Pi Pico. Eliminates manual pin setup, pulse timing, and math—returning instant readings across 6 distance units (MM, CM, M, KM, INCH, FEET) in a single function call.</p>
+      <h3 align="center">🚦 Claude Code Status Light</h3>
+      <p align="center"><b>ESP32 Desk Lamp for Claude Code's Live State</b></p>
+      <p>A physical three-LED signal lamp that mirrors what Claude Code is doing in real time—green when idle, yellow while working, and a fast red blink when it's waiting for permission. An ESP32 web server exposes simple HTTP endpoints driven by Claude Code lifecycle hooks, with non-blocking blink logic and auto-reconnecting Wi-Fi.</p>
       <p align="center">
-        <a href="https://github.com/devansh8011-oss/SonicRuler"><b>📦 Explore Repository »</b></a>
+        <a href="https://github.com/devansh8011-oss/claude-code-status-light"><b>📦 Explore Repository »</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
